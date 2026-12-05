@@ -84,7 +84,7 @@ The trained model checkpoints and configuration files are provided as a download
 - `data.yaml` — Cleaned dataset configuration.
 - `sam2.1_hiera_small.pt` — SAM 2.1 Hiera Small checkpoint.
 
-**Download:** [Corrosion Project Artifacts — GitHub Releases](https://github.com/abdo-sabrah/Corrosion-Detection-YOLO-SAM2/releases)
+**Download:** [Corrosion Project Artifacts — GitHub Releases]([https://github.com/abdo-sabrah/Corrosion-Detection-YOLO-SAM2/releases](https://github.com/abdo-sabrah/Corrosion-Detection-YOLO-SAM2/releases/download/v1.0.0/Corrosion_Project_Artifacts.zip))
 
 ## Conclusion
 
